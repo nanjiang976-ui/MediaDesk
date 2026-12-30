@@ -1,0 +1,10 @@
+# OpenSpec-Presets 与 MediaDesk 位于同一父目录。此路径相对于本文件。
+presets:
+  - path: ../../OpenSpec-Presets
+    use: [nj-standard-v2]
+
+schema: spec-driven
+skillsScope: project
+
+context: |
+  MediaDesk 是公开仓库。规划和验收记录引用仓库文件时使用相对路径，示例数据需脱敏。
